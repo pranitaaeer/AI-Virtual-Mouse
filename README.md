@@ -147,4 +147,3 @@ numpy
 ⭐ If you find this project interesting, feel free to star the repository!
 ```
 
-**Ek important baat:** README mein jo features likhe hain, unhe GitHub par final push karne se pehle actual application mein test kar lena. Especially click, double-click aur scrolling. Aur `YOUR_USERNAME` ko apne actual GitHub username se replace karna.
